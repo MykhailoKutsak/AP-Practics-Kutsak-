@@ -1,0 +1,57 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        // 1. Вивід інформації про примітивні типи
+        System.out.print("Інформація про примітивні типи даних у Java:");
+        System.out.print("Тип byte: розмір = " + Byte.SIZE/8 + " байт, мін = " + Byte.MIN_VALUE + ", макс = " + Byte.MAX_VALUE);
+        System.out.print("Тип short: розмір = " + Short.SIZE/8 + " байт, мін = " + Short.MIN_VALUE + ", макс = " + Short.MAX_VALUE);
+        System.out.print("Тип int: розмір = " + Integer.SIZE/8 + " байт, мін = " + Integer.MIN_VALUE + ", макс = " + Integer.MAX_VALUE);
+        System.out.print("Тип long: розмір = " + Long.SIZE/8 + " байт, мін = " + Long.MIN_VALUE + ", макс = " + Long.MAX_VALUE);
+        System.out.print("Тип float: розмір = " + Float.SIZE/8 + " байт, мін = " + Float.MIN_VALUE + ", макс = " + Float.MAX_VALUE);
+        System.out.print("Тип double: розмір = " + Double.SIZE/8 + " байт, мін = " + Double.MIN_VALUE + ", макс = " + Double.MAX_VALUE);
+        System.out.print("Тип char: розмір = " + Character.SIZE/8 + " байт, мін = " + (int)Character.MIN_VALUE + ", макс = " + (int)Character.MAX_VALUE);
+        System.out.print("Тип boolean: специфічний тип, має лише два значення: true або false\n");
+
+        // 2. Робота зі Scanner
+        try {
+            System.out.print("Введіть значення типу byte: ");
+            byte b = Byte.parseByte(scanner.nextLine());
+            System.out.println("Ваш byte: " + b);
+
+            System.out.print("Введіть значення типу short: ");
+            short s = Short.parseShort(scanner.nextLine());
+            System.out.println("Ваш short: " + s);
+
+            System.out.print("Введіть значення типу int: ");
+            int i = Integer.parseInt(scanner.nextLine());
+            System.out.println("Ваш int: " + i);
+
+            System.out.print("Введіть значення типу long: ");
+            long l = Long.parseLong(scanner.nextLine());
+            System.out.println("Ваш long: " + l);
+
+            System.out.print("Введіть значення типу float: ");
+            float f = Float.parseFloat(scanner.nextLine());
+            System.out.println("Ваш float: " + f);
+
+            System.out.print("Введіть значення типу double: ");
+            double d = Double.parseDouble(scanner.nextLine());
+            System.out.println("Ваш double: " + d);
+
+            System.out.print("Введіть значення типу char: ");
+            char c = scanner.nextLine().charAt(0); // беремо перший символ
+            System.out.println("Ваш char: " + c);
+
+            System.out.print("Введіть значення типу boolean (true/false): ");
+            boolean bool = Boolean.parseBoolean(scanner.nextLine());
+            System.out.println("Ваш boolean: " + bool);
+
+        } catch (Exception e) {
+            System.out.print("Помилка: введене значення не відповідає потрібному типу.");
+        }
+
+        scanner.close();
+    }
+}
